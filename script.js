@@ -12,6 +12,13 @@
 const allConcerts = {
     "concerts-2026": [
         {
+            "date": "28 NOV 2026",
+            "title": "Gait Alacant Fest",
+            "venue": "Auditorio Salesiano, Alicante",
+            "poster": "recursos/conciertos/2026-11-28-gait-alacant-fest.jpeg",
+            "description": "<p>Volvimos a Alicante por tercer año para participar en el VI Concurso para Conjuntos Instrumentales con Gaita Gallega, celebrado en el Auditorio Salesiano dentro del Gait Alacant Fest.</p>"
+        },
+        {
             "date": "08 NOV 2026",
             "title": "IX Encuentro de Gaitas y Dulzainas",
             "venue": "Paseo del Prado, Madrid",

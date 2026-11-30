@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "upcoming": [
-    {
-      "date": "2026-11-28",
-      "title": "Gait Alacant Fest",
-      "venue": "Auditorio Salesiano, Alicante",
-      "description": "Volvemos a Alicante por tercer año para participar en el VI Concurso para Conjuntos Instrumentales con Gaita Gallega.",
-      "badge": "CONCURSO",
-      "poster": "recursos/proximos/2026-11-28-gait-alacant-fest.jpeg",
-      "thumbnail": "recursos/miniaturas/2026-11-28-gait-alacant-fest.webp",
-      "imageAlt": "Cartel del Gait Alacant Fest y del VI Concurso para Conjuntos Instrumentales con Gaita Gallega en Alicante",
-      "imageKind": "cartel",
-      "contain": true,
-      "showAction": true
-    },
     {
       "date": "2026-12-19",
       "title": "Fiesta por la Educación Pública",
@@ -327,6 +314,13 @@
       }
     ],
     "2026": [
+      {
+        "date": "28 NOV 2026",
+        "title": "Gait Alacant Fest",
+        "venue": "Auditorio Salesiano, Alicante",
+        "poster": "recursos/conciertos/2026-11-28-gait-alacant-fest.jpeg",
+        "description": "<p>Volvimos a Alicante por tercer año para participar en el VI Concurso para Conjuntos Instrumentales con Gaita Gallega, celebrado en el Auditorio Salesiano dentro del Gait Alacant Fest.</p>"
+      },
       {
         "date": "08 NOV 2026",
         "title": "IX Encuentro de Gaitas y Dulzainas",
